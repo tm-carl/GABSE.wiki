@@ -5,3 +5,8 @@ Text.
 
 # Builder
 Text.
+
+# Use cases
+Text.
+
+![Quarry use case](./assets/figures/quarry_illustration.png)
