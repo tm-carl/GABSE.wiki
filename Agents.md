@@ -1,0 +1,1 @@
+A key component in the GABSE framework is the concept of "Agents". Agents are autonomous entities that can perceive their environment, make decisions, and take actions to achieve specific goals. They are designed to operate in complex and dynamic environments, and can be used in a wide range of applications, from robotics to virtual assistants.
